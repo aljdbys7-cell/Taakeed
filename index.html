@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تأكيد</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+
+  body {
+    background: #0A0E1A;
+    color: #FFFFFF;
+    padding: 12px;
+    min-height: 100vh;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    opacity: 0.9;
+  }
+
+  .header p {
+    font-size: 13px;
+    color: #00C851;
+    margin-top: 4px;
+  }
+
+  .card {
+    background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .card-header img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .card-header h3 {
+    flex: 1;
+    text-align: center;
+    font-size: 17px;
+  }
+
+  .amount {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 16px;
+  }
+
+  .currency {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 4px;
+  }
+
+  .divider {
+    height: 1px;
+    background: rgba(255,255,255,0.5);
+    margin: 14px 0;
+  }
+
+  .sender {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  .info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .info-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .info-value {
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .info-item img {
+    width: 22px;
+    height: 22px;
+    margin: 4px auto 0;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 12px 0 8px;
+  }
+
+  .transactions {
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    min-height: 200px;
+    padding: 12px;
+    overflow-y: auto;
+  }
+
+  .time-bar {
+    background: #1F2937;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .time {
+    flex: 1;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .date-info {
+    text-align: left;
+  }
+
+  .date-hijri {
+    font-size: 15px;
+  }
+
+  .date-greg {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .time-bar img {
+    width: 22px;
+    height: 22px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <div class="header">
+    <h1>تأكيد✔️</h1>
+    <h2>Taa'ked</h2>
+    <p>تأكيد - التحقق الفوري من الدفع</p>
+    <p>Instant Payment Validation</p>
+  </div>
+
+  <!-- الكرت الكبير -->
+  <div class="card">
+    <div class="card-header">
+      <img src="https://via.placeholder.com/36" alt="icon">
+      <h3>فلوسك</h3>
+    </div>
+
+    <div class="amount">2,500</div>
+    <div class="currency">ر.ي</div>
+
+    <div class="divider"></div>
+
+    <div class="sender">من / صدام الجعدبي</div>
+
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="info-label">رقم العملية</div>
+        <div class="info-value">2714</div>
+        <img src="https://via.placeholder.com/22" alt="">
+      </div>
+      <div class="info-item">
+        <div class="info-label">الرصيد بعد التحويل</div>
+        <div class="info-value">2,714 ر.ي</div>
+        <img src="https://via.placeholder.com/22" alt="">
+      </div>
+      <div class="info-item">
+        <div class="info-label">نوع التحويل</div>
+        <div class="info-value">تحويل مشترك</div>
+        <img src="https://via.placeholder.com/22" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- آخر العمليات -->
+  <div class="section-title">آخر العمليات</div>
+  <div class="transactions" id="transactions">
+    <!-- تقدر تضيف عمليات هنا -->
+  </div>
+
+  <!-- شريط الوقت -->
+  <div class="time-bar">
+    <div class="time" id="time">12:30:15 م</div>
+    <img src="https://via.placeholder.com/22" alt="calendar">
+    <div class="date-info">
+      <div class="date-hijri" id="dateHijri">السبت 16 مايو 2026</div>
+      <div class="date-greg" id="dateGreg">16 May 2026</div>
+    </div>
+  </div>
+
+<script>
+  // تحديث الوقت تلقائياً
+  function updateTime() {
+    const now = new Date();
+    const timeStr = now.toLocaleTimeString('ar-SA', {hour: '2-digit', minute: '2-digit', second: '2-digit'});
+    document.getElementById('time').textContent = timeStr;
+  }
+  setInterval(updateTime, 1000);
+  updateTime();
+</script>
+
+</body>
+</html>
